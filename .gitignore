@@ -4,3 +4,8 @@ obj/
 riderModule.iml
 /_ReSharper.Caches/
 .idea/
+.venv/
+*.db
+*.db-shm
+*.db-wal
+__pycache__/
