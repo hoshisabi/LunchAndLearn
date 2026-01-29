@@ -53,4 +53,12 @@ app.MapGet("/issues", async (IssueDbContext dbContext, HttpContext httpContext) 
 })
 .WithName("GetIssues");  // Updated name for clarity
 
+app.MapPost("/issues", async (Issue issue, IssueDbContext dbContext) =>
+{
+    // DANGER: Accepting the 'Issue' entity directly from the request body!
+    dbContext.Issues.Add(issue);
+    await dbContext.SaveChangesAsync();
+    return Results.Created($"/issues/{issue.Code}", issue);
+});
+
 app.Run();
