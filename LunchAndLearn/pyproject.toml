@@ -2,7 +2,6 @@
 name = "lunch-and-learn-tools"
 version = "0.1.0"
 description = "Python tools for LunchAndLearn application (seeding and API client)"
-requires-python = ">=3.8"
 dependencies = [
     # Main required dependency for the package's functionality:
     "requests>=2.31.0", 
